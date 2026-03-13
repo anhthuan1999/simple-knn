@@ -1,0 +1,4 @@
+# ninja log v5
+2	14460	1759968155474364486	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.9/simple_knn.o	5d6102cbab5c01b3
+2	26260	1759968167264288325	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.9/ext.o	883012f14ff878c6
+2	43253	1759968184251649013	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.9/spatial.o	7a41b3c26fed7458

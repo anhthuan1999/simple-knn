@@ -1,0 +1,10 @@
+# ninja log v5
+2	11708	1759968876363109393	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/simple_knn.o	cb06eda15afa1a7a
+1	27300	1759968891943668016	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/ext.o	3091abf8c5b182cd
+2	44035	1759968908679001543	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/spatial.o	f0608cd7f77ae12e
+2150	17423	1760058183576539230	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/simple_knn.o	e088eed74e42afa0
+2149	28571	1760058194709652211	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/ext.o	7cf8f877165b941
+2150	48059	1760058214203116373	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/spatial.o	692e9c76fdb60cef
+971	15435	1762545456403051603	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/simple_knn.o	dca11b3de7217776
+971	34443	1762545475401056119	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/ext.o	91c9f1b4a8925bb
+971	51544	1762545492502800257	/scratch/atran92/code/gmu/LoopSplat/thirdparty/simple-knn/build/temp.linux-x86_64-3.10/spatial.o	e09e86b87fb32588
